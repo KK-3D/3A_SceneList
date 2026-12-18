@@ -1,4 +1,4 @@
-# 3A_3A_Scene List for LightWave3D
+# 3A_SceneList for LightWave3D
 
 A Plugin for Layout
 
